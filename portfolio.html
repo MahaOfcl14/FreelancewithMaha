@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - FreelanceWithMaha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="./dist/output.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="fixed w-full bg-black/50 backdrop-blur-sm z-50 py-4">
+        <div class="w-[80%] mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <a href="/" class="text-lg font-bold text-primary">FreelanceWithMaha</a>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="/" class="text-white hover:text-primary transition-colors">Home</a>
+                <a href="services.html" class="text-white hover:text-primary transition-colors">Services</a>
+                <a href="portfolio.html" class="text-white hover:text-primary transition-colors">Portfolio</a>
+                <a href="about.html" class="text-white hover:text-primary transition-colors">About</a>
+                <a href="contact.html" class="text-white hover:text-primary transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden text-white" id="menuBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div class="fixed inset-0 bg-black/90 z-40 hidden" id="mobileMenu">
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="/" class="text-white text-2xl hover:text-primary transition-colors">Home</a>
+            <a href="services.html" class="text-white text-2xl hover:text-primary transition-colors">Services</a>
+            <a href="portfolio.html" class="text-white text-2xl hover:text-primary transition-colors">Portfolio</a>
+            <a href="about.html" class="text-white text-2xl hover:text-primary transition-colors">About</a>
+            <a href="contact.html" class="text-white text-2xl hover:text-primary transition-colors">Contact</a>
+        </div>
+    </div>
+
+    <main class="pt-24 pb-12">
+        <div class="w-[80%] mx-auto px-4">
+            <h1 class="section-heading">Selected Works</h1>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Lunadelle Cosmetics -->
+                <div class="bg-black/30 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-semibold mb-2">Client1</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-primary text-sm">#Automation</span>
+                            <span class="text-primary text-sm">#LeadGeneration</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">Automated order processing and customer support system</p>
+                        <button class="btn-secondary w-full">View Details</button>
+                    </div>
+                </div>
+
+                <!-- VSK Gramam -->
+                <div class="bg-black/30 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-semibold mb-2">Client2</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-primary text-sm">#WebDevelopment</span>
+                            <span class="text-primary text-sm">#AI</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">AI-powered community management platform</p>
+                        <button class="btn-secondary w-full">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Beautybliss -->
+                <div class="bg-black/30 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-semibold mb-2">Client3</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-primary text-sm">#VideoEditing</span>
+                            <span class="text-primary text-sm">#SocialMedia</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">Social media content creation and management</p>
+                        <button class="btn-secondary w-full">View Details</button>
+                    </div>
+                </div>
+
+                <!-- The Saree Tales -->
+                <div class="bg-black/30 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-semibold mb-2">Client4</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-primary text-sm">#GraphicDesign</span>
+                            <span class="text-primary text-sm">#Branding</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">Complete brand identity and marketing collateral</p>
+                        <button class="btn-secondary w-full">View Details</button>
+                    </div>
+                </div>
+
+                <!-- KS Pattu Centre -->
+                <div class="bg-black/30 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-semibold mb-2">Client5</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-primary text-sm">#Automation</span>
+                            <span class="text-primary text-sm">#Inventory</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">Automated inventory management system</p>
+                        <button class="btn-secondary w-full">View Details</button>
+                    </div>
+                </div>
+
+                <!-- Coderead -->
+                <div class="bg-black/30 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="p-6">
+                        <h2 class="text-2xl font-semibold mb-2">Client6</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-primary text-sm">#AI</span>
+                            <span class="text-primary text-sm">#Education</span>
+                        </div>
+                        <p class="text-gray-300 mb-4">AI-powered learning management system</p>
+                        <button class="btn-secondary w-full">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+     <footer class="bg-black/30 border-t border-white/10 py-12">
+        <div class="w-[80%] mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+               
+
+        <div class="border-t border-white/10 mt-8 pt-8 text-center">
+            <p class="text-gray-400">© 2025 FreelanceWithMaha. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Portfolio Item Click Handler
+        document.querySelectorAll('.btn-secondary').forEach(button => {
+            button.addEventListener('click', () => {
+                alert('Project details coming soon!');
+            });
+        });
+    </script>
+</body>
+</html>

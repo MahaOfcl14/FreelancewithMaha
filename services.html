@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - FreelanceWithMaha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="./dist/output.css" rel="stylesheet">
+</head>
+<body class="bg-[#0B0B1F] min-h-screen font-poppins text-white">
+    <nav class="fixed w-full bg-[#0B0B1F]/50 backdrop-blur-sm z-50 py-4">
+        <div class="w-[80%] mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <a href="/" class="text-lg font-bold text-primary">FreelanceWithMaha</a>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="/" class="text-white hover:text-primary transition-colors">Home</a>
+                <a href="services.html" class="text-white hover:text-primary transition-colors">Services</a>
+                <a href="portfolio.html" class="text-white hover:text-primary transition-colors">Portfolio</a>
+                <a href="about.html" class="text-white hover:text-primary transition-colors">About</a>
+                <a href="contact.html" class="text-white hover:text-primary transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden text-white" id="menuBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div class="fixed inset-0 bg-black/90 z-40 hidden" id="mobileMenu">
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="/" class="text-white text-2xl hover:text-primary transition-colors">Home</a>
+            <a href="services.html" class="text-white text-2xl hover:text-primary transition-colors">Services</a>
+            <a href="portfolio.html" class="text-white text-2xl hover:text-primary transition-colors">Portfolio</a>
+            <a href="about.html" class="text-white text-2xl hover:text-primary transition-colors">About</a>
+            <a href="contact.html" class="text-white text-2xl hover:text-primary transition-colors">Contact</a>
+        </div>
+    </div>
+
+    <main class="pt-24 pb-12">
+        <div class="w-[80%] mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Automation Service -->
+                <div class="bg-[#0B0B1F]/30 rounded-2xl p-8 border border-white/10 hover:border-yellow-400/50 transition-all">
+                    <div class="flex items-center gap-4 mb-6">
+                        <svg class="w-8 h-8 text-yellow-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                        <h2 class="text-2xl font-bold">Automation</h2>
+                    </div>
+                    <p class="text-gray-400 mb-6">Transform your business operations with intelligent automation solutions that eliminate repetitive tasks and increase efficiency.</p>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-6 py-3 rounded-full inline-flex items-center gap-2 transition-colors">
+                        Get Started
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- AI Agents Service -->
+                <div class="bg-[#0B0B1F]/30 rounded-2xl p-8 border border-white/10 hover:border-yellow-400/50 transition-all">
+                    <div class="flex items-center gap-4 mb-6">
+                        <svg class="w-8 h-8 text-yellow-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-14c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/>
+                        </svg>
+                        <h2 class="text-2xl font-bold">AI Agents</h2>
+                    </div>
+                    <p class="text-gray-400 mb-6">Leverage cutting-edge AI technology to enhance your business processes and decision-making capabilities.</p>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-6 py-3 rounded-full inline-flex items-center gap-2 transition-colors">
+                        Get Started
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Lead Generation Service -->
+                <div class="bg-[#0B0B1F]/30 rounded-2xl p-8 border border-white/10 hover:border-yellow-400/50 transition-all">
+                    <div class="flex items-center gap-4 mb-6">
+                        <svg class="w-8 h-8 text-yellow-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V18h14v-1.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05.02.01.03.03.04.04 1.14.83 1.93 1.94 1.93 3.41V18h6v-1.5c0-2.33-4.67-3.5-7-3.5z"/>
+                        </svg>
+                        <h2 class="text-2xl font-bold">Lead Generation</h2>
+                    </div>
+                    <p class="text-gray-400 mb-6">Generate high-quality leads and expand your customer base through targeted marketing strategies.</p>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-6 py-3 rounded-full inline-flex items-center gap-2 transition-colors">
+                        Get Started
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black/30 border-t border-white/10 py-12">
+        <div class="w-[80%] mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+               
+
+        <div class="border-t border-white/10 mt-8 pt-8 text-center">
+            <p class="text-gray-400">© 2025 FreelanceWithMaha. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
